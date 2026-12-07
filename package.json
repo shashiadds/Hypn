@@ -1,6 +1,7 @@
 {
   "name": "manasvi-hypnotherapy-clinic",
   "version": "1.0.0",
+  "type": "module",
   "private": true,
   "description": "Bilingual (English & Marathi) mobile-compliant website for a women-led clinical hypnotherapy clinic.",
   "scripts": {

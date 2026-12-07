@@ -962,8 +962,236 @@ details:not([open])::details-content {
   background: var(--surface);
   color: var(--text);
   border-radius: var(--radius-lg);
-  padding: clamp(1.35rem, 3.5vw, 2.15rem);
+  padding: clamp(1.25rem, 3.5vw, 2rem);
   box-shadow: var(--shadow-md);
+}
+
+/* Interactive Appointment Calendar & Slot Picker */
+.booking-step {
+  margin-bottom: 1.25rem;
+}
+
+.step-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.55rem;
+}
+
+.duration-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.duration-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 0.7rem 0.9rem;
+  min-block-size: 56px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.duration-btn strong {
+  font-size: 0.94rem;
+  color: var(--primary);
+}
+
+.duration-btn small {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.duration-btn.is-selected {
+  border-color: var(--primary);
+  background: var(--primary-tint);
+}
+
+.cal-header,
+.slots-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.cal-header .step-label,
+.slots-header .step-label {
+  margin-bottom: 0;
+}
+
+.cal-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.cal-month-label {
+  font-size: 0.88rem;
+  color: var(--primary);
+  min-inline-size: 7.5rem;
+  text-align: center;
+}
+
+.cal-nav-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--primary);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.cal-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cal-weekdays,
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.3rem;
+}
+
+.cal-weekdays span {
+  text-align: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding-bottom: 0.25rem;
+}
+
+.cal-day {
+  min-block-size: 38px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.cal-day:hover:not(:disabled) {
+  border-color: var(--primary);
+}
+
+.cal-day.is-selected {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+}
+
+.cal-day:disabled {
+  background: transparent;
+  color: #b5b0a8;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.cal-day.is-empty {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.slots-status {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 0.5rem;
+}
+
+.slot-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 0.4rem;
+  min-block-size: 48px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--primary);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.slot-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--primary-tint);
+}
+
+.slot-btn.is-selected {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.slot-btn:disabled {
+  background: #f0ece6;
+  border-color: #e4ddd4;
+  color: #9b958d;
+  cursor: not-allowed;
+}
+
+.slot-btn small {
+  font-size: 0.68rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.slots-empty {
+  grid-column: 1 / -1;
+  padding: 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-soft);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.error-msg[hidden] {
+  display: none !important;
+}
+
+#slot-error:not([hidden]),
+.submit-error:not([hidden]) {
+  display: flex;
+  margin-bottom: 0.75rem;
+}
+
+.success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
 }
 
 .field {

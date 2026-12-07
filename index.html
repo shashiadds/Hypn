@@ -372,7 +372,7 @@
           <div class="contact-details-card">
             <div class="contact-row">
               <span class="contact-label" data-i18n="contact_hours_label">Clinic Hours</span>
-              <strong data-i18n="contact_hours_val">Mon – Sat: 10:00 AM – 7:00 PM</strong>
+              <strong data-i18n="contact_hours_val">Mon – Sat: 10:00 AM – 7:00 PM (By Appointment Only)</strong>
             </div>
             <div class="contact-row">
               <span class="contact-label" data-i18n="contact_loc_label">Location</span>
@@ -391,6 +391,53 @@
 
         <div class="book-form-card">
           <form id="booking-form" novalidate>
+            <!-- Step 1: Duration -->
+            <div class="booking-step">
+              <span class="step-label" data-i18n="cal_step_duration">1. Select Session Duration</span>
+              <div class="duration-group" role="radiogroup" aria-label="Session duration">
+                <button type="button" class="duration-btn is-selected" data-duration="30" role="radio" aria-checked="true">
+                  <strong data-i18n="dur_30_title">30 Minutes</strong>
+                  <small data-i18n="dur_30_sub">Discovery / Follow-up</small>
+                </button>
+                <button type="button" class="duration-btn" data-duration="60" role="radio" aria-checked="false">
+                  <strong data-i18n="dur_60_title">1 Hour</strong>
+                  <small data-i18n="dur_60_sub">Full Therapy Session</small>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Calendar Date -->
+            <div class="booking-step">
+              <div class="cal-header">
+                <span class="step-label" data-i18n="cal_step_date">2. Choose Date (Mon – Sat)</span>
+                <div class="cal-nav">
+                  <button type="button" id="cal-prev" class="cal-nav-btn" aria-label="Previous month">‹</button>
+                  <strong id="cal-month-label" class="cal-month-label">December 2026</strong>
+                  <button type="button" id="cal-next" class="cal-nav-btn" aria-label="Next month">›</button>
+                </div>
+              </div>
+              <div class="cal-weekdays" aria-hidden="true" id="cal-weekdays"></div>
+              <div class="cal-grid" id="cal-grid" role="grid" aria-label="Appointment dates"></div>
+            </div>
+
+            <!-- Step 3: Available Time Slots -->
+            <div class="booking-step">
+              <div class="slots-header">
+                <span class="step-label" data-i18n="cal_step_slot">3. Pick Available Time (IST)</span>
+                <span id="slots-status" class="slots-status" aria-live="polite"></span>
+              </div>
+              <div id="slots-grid" class="slots-grid" role="radiogroup" aria-label="Available time slots"></div>
+              <div id="slot-error" class="error-msg" hidden>
+                <span role="img" aria-label="Error">!</span>
+                <span data-i18n="cal_slot_err">Please select an available time slot above.</span>
+              </div>
+            </div>
+
+            <!-- Step 4: Client Details -->
+            <div class="booking-step">
+              <span class="step-label" data-i18n="cal_step_details">4. Your Details</span>
+            </div>
+
             <div class="field">
               <label for="full-name" data-i18n="form_name_label">Full Name</label>
               <input
@@ -477,17 +524,21 @@
               ></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">Request Appointment</button>
+            <div id="submit-error" class="error-msg submit-error" hidden role="alert"></div>
+            <button type="submit" id="submit-booking-btn" class="btn btn-primary btn-full" data-i18n="form_submit">Confirm Appointment</button>
             <p class="form-privacy" data-i18n="form_privacy">Your information is 100% private and used only to contact you about your session.</p>
           </form>
 
           <div id="form-success" class="form-success" hidden role="status" aria-live="polite">
             <div class="success-icon" aria-hidden="true">✓</div>
-            <h3 data-i18n="form_success_title">Thank You — Request Received</h3>
+            <h3 data-i18n="form_success_title">Appointment Confirmed</h3>
             <p id="form-success-summary" data-i18n="form_success_desc">
-              We have noted your details. Our clinic will reach out shortly via WhatsApp or phone to confirm your time.
+              We have reserved your slot. Our clinic will reach out shortly via WhatsApp or phone.
             </p>
-            <button type="button" id="reset-form-btn" class="btn btn-secondary" data-i18n="form_another">Submit Another Request</button>
+            <div class="success-actions">
+              <a id="whatsapp-confirm-link" class="btn btn-whatsapp" href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" data-i18n="btn_send_whatsapp">Send Details on WhatsApp</a>
+              <button type="button" id="reset-form-btn" class="btn btn-secondary" data-i18n="form_another">Book Another Appointment</button>
+            </div>
           </div>
         </div>
       </div>
