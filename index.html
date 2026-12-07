@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Manasvi Hypnotherapy &amp; Mind Wellness Clinic</title>
+  <meta name="description" content="Compassionate, evidence-based clinical hypnotherapy for stress, anxiety, deep sleep, confidence, and women's emotional wellness. Sessions in English and Marathi.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <!-- Responsive Navigation (Modern Web Guidance: single semantic nav + native popover) -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="#top" aria-label="Manasvi Hypnotherapy Clinic Home">
+        <svg class="logo-mark" width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+          <path d="M18 6C18 13.5 11.5 17 11.5 22.5C11.5 26.2 14.4 29 18 29C21.6 29 24.5 26.2 24.5 22.5C24.5 17 18 13.5 18 6Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M18 12.5V26" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">
+          <strong data-i18n="clinic_short">Manasvi</strong>
+          <small data-i18n="clinic_tagline">Hypnotherapy Clinic</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selection">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="mr" aria-pressed="false">मराठी</button>
+        </div>
+
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"/>
+              <line x1="4" y1="12" x2="20" y2="12"/>
+              <line x1="4" y1="17" x2="20" y2="17"/>
+            </svg>
+            <span data-i18n="nav_menu">Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#therapies" data-i18n="nav_therapies">Therapies</a></li>
+            <li><a href="#process" data-i18n="nav_process">How It Works</a></li>
+            <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+            <li><a href="#book" class="nav-cta" data-i18n="nav_book">Book Session</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero_eyebrow">Safe • Confidential • Women-Led Mind Wellness</span>
+          </p>
+          <h1 data-i18n="hero_title">Quiet the Overthinking. Reclaim Your Inner Calm.</h1>
+          <p class="hero-lead" data-i18n="hero_subtitle">
+            Gentle, evidence-based clinical hypnotherapy designed to help you release deep-rooted stress, sleep peacefully, and step forward with quiet confidence — in-clinic or online.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#book" class="btn btn-primary" data-i18n="hero_cta_primary">Book Free 15-Min Discovery Call</a>
+            <a href="#therapies" class="btn btn-secondary" data-i18n="hero_cta_secondary">Explore Therapies</a>
+          </div>
+          <ul class="trust-pills" aria-label="Clinic highlights">
+            <li data-i18n="trust_1">100% Confidential 1-on-1</li>
+            <li data-i18n="trust_2">English &amp; Marathi Sessions</li>
+            <li data-i18n="trust_3">In-Clinic &amp; Video Consultations</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card-frame">
+            <svg class="hero-illustration" viewBox="0 0 420 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="aura1" cx="50%" cy="45%" r="50%">
+                  <stop offset="0%" stop-color="#D9E4DD"/>
+                  <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="archGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#EFE7DC"/>
+                  <stop offset="100%" stop-color="#E3ECE6"/>
+                </linearGradient>
+              </defs>
+              <circle cx="210" cy="215" r="190" fill="url(#aura1)"/>
+              <rect x="65" y="42" width="290" height="356" rx="145" fill="url(#archGrad)" stroke="#C7D3CB" stroke-width="1.5"/>
+              <!-- Serene Concentric Breath Ripples -->
+              <circle cx="210" cy="195" r="108" stroke="#3D6B5E" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="4 6"/>
+              <circle cx="210" cy="195" r="78" stroke="#B87A5C" stroke-opacity="0.28" stroke-width="1.2"/>
+              <circle cx="210" cy="195" r="48" fill="#FFFFFF" fill-opacity="0.65" stroke="#3D6B5E" stroke-opacity="0.35" stroke-width="1.5"/>
+              <!-- Lotus / Mindful Silhouette -->
+              <path d="M210 155C210 177 188 188 188 205C188 217 198 226 210 226C222 226 232 217 232 205C232 188 210 177 210 155Z" fill="#3D6B5E" fill-opacity="0.82"/>
+              <path d="M188 214C172 206 164 192 167 179C179 183 189 194 191 208" fill="#B87A5C" fill-opacity="0.55"/>
+              <path d="M232 214C248 206 256 192 253 179C241 183 231 194 229 208" fill="#B87A5C" fill-opacity="0.55"/>
+              <!-- Botanical Stem -->
+              <path d="M132 332C162 308 258 308 288 332" stroke="#3D6B5E" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="210" cy="270" r="3" fill="#B87A5C"/>
+            </svg>
+            <div class="floating-badge">
+              <span class="badge-title" data-i18n="hero_badge_title">Safe &amp; Guided</span>
+              <span class="badge-sub" data-i18n="hero_badge_sub">You remain aware &amp; in control at every moment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Preview Notice Banner (helpful when showing to the clinic owner) -->
+    <div class="preview-banner" role="note">
+      <div class="container preview-banner-inner">
+        <span class="preview-tag" data-i18n="preview_tag">Template Preview</span>
+        <p data-i18n="preview_note">
+          Sample clinic name, practitioner profile, and contact details are shown below — ready to be customized with your exact details.
+        </p>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-portrait-card">
+          <div class="portrait-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="96" height="96" fill="none">
+              <circle cx="60" cy="60" r="56" fill="#E3ECE6" stroke="#3D6B5E" stroke-opacity="0.25" stroke-width="1.5"/>
+              <circle cx="60" cy="46" r="18" fill="#3D6B5E" fill-opacity="0.25"/>
+              <path d="M28 96C32 76 45 68 60 68C75 68 88 76 92 96" fill="#3D6B5E" fill-opacity="0.22"/>
+            </svg>
+            <span class="portrait-caption" data-i18n="about_photo_hint">Practitioner Photo</span>
+          </div>
+          <div class="credentials-box">
+            <h3 data-i18n="about_name">Dr. Ananya Deshmukh</h3>
+            <p class="cred-role" data-i18n="about_role">Certified Clinical Hypnotherapist &amp; Mind Wellness Coach</p>
+            <ul class="cred-list">
+              <li data-i18n="cred_1">Certified Clinical Hypnotherapy Practitioner</li>
+              <li data-i18n="cred_2">8+ Years Guiding Women &amp; Families</li>
+              <li data-i18n="cred_3">Fluent in Marathi &amp; English</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-kicker" data-i18n="about_kicker">Meet Your Therapist</p>
+          <h2 data-i18n="about_title">A Warm, Judgment-Free Space for Lasting Mental Peace</h2>
+          <p data-i18n="about_p1">
+            True healing begins when you feel deeply heard and safe. At Manasvi Hypnotherapy Clinic, every session is tailored to your unique emotional rhythm — combining clinical hypnotherapy, breathwork, and gentle subconscious reframing.
+          </p>
+          <p data-i18n="about_p2">
+            Whether you are navigating relentless daily stress, sleepless nights, past emotional blocks, or preparing for a major life transition, we work together at your pace so change feels natural and sustainable.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <strong>100%</strong>
+              <span data-i18n="stat_1">Private &amp; Confidential</span>
+            </div>
+            <div class="stat">
+              <strong>45–60 <small data-i18n="stat_min">min</small></strong>
+              <span data-i18n="stat_2">Focused 1-on-1 Sessions</span>
+            </div>
+            <div class="stat">
+              <strong>2</strong>
+              <span data-i18n="stat_3">Languages: Marathi &amp; English</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Therapies / Areas of Support -->
+    <section class="section therapies-section" id="therapies">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="therapies_kicker">How We Can Help</p>
+          <h2 data-i18n="therapies_title">Specialized Hypnotherapy Programs</h2>
+          <p class="section-subtitle" data-i18n="therapies_subtitle">
+            Each program addresses the root subconscious patterns behind how you feel, think, and respond.
+          </p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="therapy-card">
+            <div class="card-icon" aria-hidden="true">🌿</div>
+            <h3 data-i18n="th_1_title">Stress, Anxiety &amp; Overthinking</h3>
+            <p data-i18n="th_1_desc">Calm a racing mind, ease physical tension, and build steady emotional resilience for work and home.</p>
+          </article>
+
+          <article class="therapy-card">
+            <div class="card-icon" aria-hidden="true">🌙</div>
+            <h3 data-i18n="th_2_title">Deep Sleep &amp; Insomnia Relief</h3>
+            <p data-i18n="th_2_desc">Retrain your nervous system to let go at night and wake up genuinely rested without dependency.</p>
+          </article>
+
+          <article class="therapy-card">
+            <div class="card-icon" aria-hidden="true">✨</div>
+            <h3 data-i18n="th_3_title">Confidence &amp; Self-Worth</h3>
+            <p data-i18n="th_3_desc">Quiet self-doubt and imposter feelings so you speak, lead, and set boundaries with clarity.</p>
+          </article>
+
+          <article class="therapy-card">
+            <div class="card-icon" aria-hidden="true">🕊️</div>
+            <h3 data-i18n="th_4_title">Phobias, Fears &amp; Emotional Healing</h3>
+            <p data-i18n="th_4_desc">Gently release deep-seated fears (travel, stage, medical, social) and unresolved emotional weight.</p>
+          </article>
+
+          <article class="therapy-card">
+            <div class="card-icon" aria-hidden="true">🌸</div>
+            <h3 data-i18n="th_5_title">Women's Wellness &amp; Maternity Calm</h3>
+            <p data-i18n="th_5_desc">Supportive hypnotherapy for fertility stress, peaceful pregnancy, childbirth calm, and postpartum balance.</p>
+          </article>
+
+          <article class="therapy-card">
+            <div class="card-icon" aria-hidden="true">🧭</div>
+            <h3 data-i18n="th_6_title">Habit &amp; Lifestyle Transformation</h3>
+            <p data-i18n="th_6_desc">Rewire automatic habits around emotional eating, procrastination, screen fatigue, or smoking cessation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works + Myths vs Facts -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="process_kicker">Your Journey</p>
+          <h2 data-i18n="process_title">What Happens in a Session?</h2>
+          <p class="section-subtitle" data-i18n="process_subtitle">
+            Clinical hypnotherapy is a calm, collaborative state of focused relaxation — nothing like stage hypnosis.
+          </p>
+        </header>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step_1_title">Warm Discovery Conversation</h3>
+            <p data-i18n="step_1_desc">We begin by listening to your goals, answering every question, and creating a comfortable, clear plan.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step_2_title">Guided Deep Relaxation</h3>
+            <p data-i18n="step_2_desc">You sit comfortably with eyes closed while gentle voice guidance helps your body relax and your mind focus.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step_3_title">Positive Subconscious Reframing</h3>
+            <p data-i18n="step_3_desc">We replace unhelpful automatic patterns with calm, empowering responses that carry into everyday life.</p>
+          </li>
+        </ol>
+
+        <div class="reassurance-box">
+          <h3 data-i18n="myth_title">Important Reassurance</h3>
+          <div class="reassurance-grid">
+            <div>
+              <strong data-i18n="myth_1_q">You are always in control</strong>
+              <p data-i18n="myth_1_a">You cannot be made to say or do anything against your will. You can open your eyes and pause anytime.</p>
+            </div>
+            <div>
+              <strong data-i18n="myth_2_q">You remain aware, not unconscious</strong>
+              <p data-i18n="myth_2_a">Hypnosis feels similar to being deeply absorbed in a good book or peaceful meditation right before sleep.</p>
+            </div>
+            <div>
+              <strong data-i18n="myth_3_q">Grounded &amp; respectful care</strong>
+              <p data-i18n="myth_3_a">Every session honors your personal values, privacy, and comfort in either Marathi or English.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="stories">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="stories_kicker">Client Reflections</p>
+          <h2 data-i18n="stories_title">Gentle Shifts, Meaningful Relief</h2>
+        </header>
+
+        <div class="testimonials-grid">
+          <blockquote class="quote-card">
+            <p data-i18n="q_1_text">“After months of waking up at 3 AM with work anxiety, just three sessions helped my mind finally slow down. Talking in Marathi made me feel understood right away.”</p>
+            <footer>— <cite data-i18n="q_1_author">Priya S., Pune (Sample)</cite></footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p data-i18n="q_2_text">“I was nervous about what hypnosis would feel like, but it was the most peaceful hour of my week. My fear of driving on highways has completely eased.”</p>
+            <footer>— <cite data-i18n="q_2_author">Sneha K., Mumbai (Sample)</cite></footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p data-i18n="q_3_text">“Her calm voice and non-judgmental approach helped me rebuild my confidence after maternity leave. Online video sessions worked seamlessly from home.”</p>
+            <footer>— <cite data-i18n="q_3_author">Aditi M., Bengaluru (Sample)</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion (Modern Web Guidance: native details/summary + ::details-content) -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <header class="section-header">
+          <p class="section-kicker" data-i18n="faq_kicker">Common Questions</p>
+          <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+        </header>
+
+        <div class="accordion">
+          <details>
+            <summary data-i18n="faq_1_q">Is clinical hypnotherapy safe?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq_1_a">Yes. Clinical hypnotherapy is a completely natural, non-invasive, drug-free relaxation process. You remain awake, aware, and in full control throughout the entire session.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary data-i18n="faq_2_q">How many sessions will I need?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq_2_a">Many clients notice meaningful shifts within 3 to 6 sessions, depending on the goal. During your free 15-minute discovery call, we will discuss a realistic plan tailored to you.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary data-i18n="faq_3_q">Do online video sessions work as well as in-clinic visits?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq_3_a">Yes. Because hypnotherapy works through voice guidance and your own quiet focus, being in the comfort of your own home often helps you relax even faster.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary data-i18n="faq_4_q">Can I take my sessions in Marathi?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq_4_a">Absolutely. Sessions are conducted in Marathi, English, or a comfortable blend of both — whichever feels most natural to your thoughts and emotions.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary data-i18n="faq_5_q">Is everything I share kept confidential?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq_5_a">Yes, 100%. All personal history, session notes, and inquiries are strictly private and never shared with anyone.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section class="section book-section" id="book">
+      <div class="container book-grid">
+        <div class="book-info">
+          <p class="section-kicker" data-i18n="book_kicker">Begin Gently</p>
+          <h2 data-i18n="book_title">Request a Consultation or Discovery Call</h2>
+          <p data-i18n="book_desc">
+            Share a few details below and we will reach out via WhatsApp or phone within 24 hours to schedule a convenient slot.
+          </p>
+
+          <div class="contact-details-card">
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact_hours_label">Clinic Hours</span>
+              <strong data-i18n="contact_hours_val">Mon – Sat: 10:00 AM – 7:00 PM</strong>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact_loc_label">Location</span>
+              <strong data-i18n="contact_loc_val">Pune / Online Worldwide (Sample)</strong>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact_phone_label">Phone / WhatsApp</span>
+              <strong><a href="tel:+919800000000">+91 98000 00000</a></strong>
+            </div>
+            <div class="quick-connect-buttons">
+              <a class="btn btn-whatsapp" href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" data-i18n="btn_whatsapp">Chat on WhatsApp</a>
+              <a class="btn btn-outline-light" href="tel:+919800000000" data-i18n="btn_call">Call Clinic</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="book-form-card">
+          <form id="booking-form" novalidate>
+            <div class="field">
+              <label for="full-name" data-i18n="form_name_label">Full Name</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                required
+                minlength="2"
+                autocomplete="name"
+                data-error="name-error"
+                data-i18n-placeholder="form_name_ph"
+                placeholder="e.g., Sneha Kulkarni"
+              >
+              <div id="name-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span>
+                <span data-i18n="form_name_err">Please enter your full name (at least 2 characters).</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="phone" data-i18n="form_phone_label">Phone or WhatsApp Number</label>
+              <span id="phone-hint" class="hint" data-i18n="form_phone_hint">10-digit mobile number for appointment confirmation</span>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                pattern="[0-9\s\+\-]{10,15}"
+                autocomplete="tel"
+                aria-describedby="phone-hint"
+                data-error="phone-error"
+                placeholder="+91 98XXXXXXXX"
+              >
+              <div id="phone-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span>
+                <span data-i18n="form_phone_err">Please enter a valid 10-digit phone or WhatsApp number.</span>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="session-mode" data-i18n="form_mode_label">Session Type</label>
+                <select id="session-mode" name="sessionMode" required data-error="mode-error">
+                  <option value="online" data-i18n="form_mode_online">Online Video Session</option>
+                  <option value="in-clinic" data-i18n="form_mode_clinic">In-Clinic Visit</option>
+                  <option value="discovery" data-i18n="form_mode_call">Free 15-Min Discovery Call</option>
+                </select>
+                <div id="mode-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span>
+                  <span data-i18n="form_mode_err">Please choose a session type.</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="pref-lang" data-i18n="form_lang_label">Preferred Language</label>
+                <select id="pref-lang" name="preferredLanguage">
+                  <option value="marathi" data-i18n="form_lang_mr">Marathi (मराठी)</option>
+                  <option value="english" data-i18n="form_lang_en">English</option>
+                  <option value="both" data-i18n="form_lang_both">Both / Comfortable with either</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="focus-area" data-i18n="form_focus_label">Primary Area of Support</label>
+              <select id="focus-area" name="focusArea">
+                <option value="stress" data-i18n="th_1_title">Stress, Anxiety &amp; Overthinking</option>
+                <option value="sleep" data-i18n="th_2_title">Deep Sleep &amp; Insomnia Relief</option>
+                <option value="confidence" data-i18n="th_3_title">Confidence &amp; Self-Worth</option>
+                <option value="phobia" data-i18n="th_4_title">Phobias, Fears &amp; Emotional Healing</option>
+                <option value="women" data-i18n="th_5_title">Women's Wellness &amp; Maternity Calm</option>
+                <option value="habits" data-i18n="th_6_title">Habit &amp; Lifestyle Transformation</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message" data-i18n="form_msg_label">Anything you'd like to share (Optional)</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                data-i18n-placeholder="form_msg_ph"
+                placeholder="Preferred days/times or a brief note..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">Request Appointment</button>
+            <p class="form-privacy" data-i18n="form_privacy">Your information is 100% private and used only to contact you about your session.</p>
+          </form>
+
+          <div id="form-success" class="form-success" hidden role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h3 data-i18n="form_success_title">Thank You — Request Received</h3>
+            <p id="form-success-summary" data-i18n="form_success_desc">
+              We have noted your details. Our clinic will reach out shortly via WhatsApp or phone to confirm your time.
+            </p>
+            <button type="button" id="reset-form-btn" class="btn btn-secondary" data-i18n="form_another">Submit Another Request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-i18n="clinic_full">Manasvi Hypnotherapy &amp; Mind Wellness Clinic</strong>
+        <p data-i18n="footer_disclaimer">Clinical hypnotherapy complements medical and psychological care and does not replace emergency medical treatment.</p>
+      </div>
+      <div class="footer-meta">
+        <span data-i18n="footer_copy">© 2026 Manasvi Hypnotherapy Clinic. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar (Thumb-friendly mobile UX) -->
+  <div class="mobile-action-bar" role="region" aria-label="Quick contact actions">
+    <a href="tel:+919800000000" class="mobile-bar-btn">
+      <span aria-hidden="true">📞</span>
+      <span data-i18n="btn_call_short">Call</span>
+    </a>
+    <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+      <span aria-hidden="true">💬</span>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#book" class="mobile-bar-btn is-primary">
+      <span data-i18n="nav_book">Book Session</span>
+    </a>
+  </div>
+</body>
+</html>

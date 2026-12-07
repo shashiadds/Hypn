@@ -1,0 +1,11 @@
+{
+  "name": "manasvi-hypnotherapy-clinic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual (English & Marathi) mobile-compliant website for a women-led clinical hypnotherapy clinic.",
+  "scripts": {
+    "dev": "npx --yes vite --port 5173",
+    "build": "npx --yes vite build",
+    "preview": "npx --yes vite preview --port 4173"
+  }
+}
